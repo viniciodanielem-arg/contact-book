@@ -16,3 +16,6 @@ class Contact:
 
     def get_email(self):
         return self.email
+
+    def get_phone_number(self):
+        return self.phone
