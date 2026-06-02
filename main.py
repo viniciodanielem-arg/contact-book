@@ -5,12 +5,7 @@ from ui import add_contact, main_menu, remove_contact, search_for_contact
 
 
 def auto_save(contact_book):
-    updated_contacts = []
-
-    for contact in contact_book.contacts:
-        updated_contacts.append(contact)
-
-    save_to_file(updated_contacts)
+    save_to_file(contact_book.contacts)
 
 
 

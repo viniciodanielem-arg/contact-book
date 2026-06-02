@@ -8,8 +8,8 @@ def add_contact(contact_book):
     try:
         contact = Contact(name, phone, email)
         contact_book.add(contact)
-    except ValueError:
-        print("name cannot be empty.")
+    except ValueError as e:
+        print(e)
 
 def remove_contact(contact_book):
     name = input("Enter the name you wish to remove: ")
