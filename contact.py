@@ -10,3 +10,9 @@ class Contact:
 
     def __str__(self):
         return f"{self.name} | {self.phone} | {self.email}"
+
+    def get_name(self):
+        return self.name
+
+    def get_email(self):
+        return self.email
