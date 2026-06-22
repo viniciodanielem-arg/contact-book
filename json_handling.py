@@ -1,4 +1,5 @@
 import json
+import csv
 from contact import Contact
 FILE_PATH = "contacts.json"
 
@@ -35,4 +36,17 @@ def save_to_file(contacts):
     with open(FILE_PATH, "w") as file:
         json.dump(contact_dicts, file, indent=4)
 
+
+def export_to_csv(contacts, filename="contacts.csv"):
+    with open(filename, "w", newline="") as file:
+        writer = csv.writer(file)
+
+        writer.writerow(["name", "phone", "email"])
+
+        for contact in contacts:
+            writer.writerow([
+                contact.get_name(),
+                contact.get_phone_number(),
+                contact.get_email()
+            ])
 

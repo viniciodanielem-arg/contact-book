@@ -32,4 +32,5 @@ def main_menu():
     print("2. remove a contact")
     print("3. search for a contact")
     print("4. list contacts")
-    print("5. quit")
+    print("5. export contacts to CSV")
+    print("6. quit")
